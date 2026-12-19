@@ -81,6 +81,8 @@
  peace_humiliate_desc: "Attraverso la guerra e mezzi coercitivi, affermeremo il nostro dominio contro i nostri rivali. La nostra superiorità sarà chiara e palese attraverso questo trattato di pace."
  peace_humiliate_entry: "Umilia [TARGET_COUNTRY.Custom('IT_La')][TARGET_COUNTRY.GetNameWithFlag]"
  peace_humiliate_entry_short: "Umilia [TARGET_COUNTRY.Custom('IT_La')][TARGET_COUNTRY.GetNameWithFlagWithNoTooltip]"
+ peace_humiliate_gain_political_influence_tt: "guadagno di [political_influence|e] in base alla forza economica relativa"
+ peace_humiliate_lose_political_influence_tt: "perdita di [political_influence|e] in base alla forza economica relativa"
  #
  claim_french_throne: "Unione con [GetCountry('FRA').Custom('IT_La')][GetCountry('FRA').GetNameWithNoTooltip]"
  claim_french_throne_entry: "Rivendica il Trono di [GetCountry('FRA').GetNameWithNoTooltip]"
@@ -278,7 +280,7 @@
  dissolve_hanseatic_league_peace_deal_entry_short: "Scioglimento della Lega Anseatica"
 
  FAVORS_GAIN_FROM_LAND_NOT_PROMISED: "[COUNTRY.Custom('IT_La')|U][COUNTRY.GetName] riceve dei terreni anche se non gli erano stati promessi. Basato sul loro Contributo di Guerra del $CONT|%Y$, dando loro il $PERC|%Y$ dell'offerta, ti dovranno $AMT|Y$ [favors|e]."
- FAVORS_GAIN_FROM_LAND: "[COUNTRY.Custom('IT_La')|U][COUNTRY.GetName] riceve più territori del previsto rispetto al suo Contributo di Guerra del $CONT|%Y$, e ci dovrà $AMT|Y$ [favors|e]."
+ FAVORS_GAIN_FROM_LAND: "[COUNTRY.Custom('IT_La')|U][COUNTRY.GetName] riceve più territori del previsto rispetto al suo Contributo di Guerra del $CONT|%Y$. Cedendogli il $PERC|%Y$ dell'offerta, ci dovrà $AMT|Y$ [favors|e]."
  TRUST_HIT_FROM_NO_LAND: "[COUNTRY.Custom('IT_La')|U][COUNTRY.GetName] riceve meno territori del previsto rispetto al suo Contributo di Guerra $CONT|%Y$, riducendo la loro [trust|e] di $AMT|-$ e l'[opinion|e] di $OPINION|+$."
  EXPECTS_BIGGER_DEAL: "[COUNTRY.Custom('IT_La')|U][COUNTRY.GetName] crede che possiamo pressarli per un accordo migliore."
  AI_WANTS_PROVINCES: "[COUNTRY.Custom('IT_La')|U][COUNTRY.GetName] è interessato alle seguenti località: $LIST$."

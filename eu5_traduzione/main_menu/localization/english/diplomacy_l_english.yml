@@ -12,6 +12,8 @@
  country_is_at_war: "@trigger_no![COUNTRY.Custom('IT_ART_RANGO')|U][COUNTRY.GetLongName] è in [war|e]!"
 
  PEACE_OFFER_ABANDON_HOLY_WAR: "#T Abbandonare la Guerra Santa!#!\nFirmare una pace separata mentre i fedeli combattono ancora ti metterà contro gli altri membri, e ti costerà [prestige|e] e [religious_influence|e]."
+ THREAT_HUMAN_COUNTRY_TITLE: "Un Paese Controllato da un Giocatore"
+ THREAT_HUMAN_COUNTRY_DESC: "Questo paese è controllato da un giocatore umano, quindi non c'è alcuna minaccia da calcolare. Qualunque cosa abbia in programma, non scommetteremmo sulla sua assennatezza."
 
 
  THEY_ARE_THREAT_HEADER: "#T [COUNTRY.Custom('IT_La')|U][COUNTRY.GetNameWithNoTooltip] è una Minaccia#!"
@@ -375,7 +377,7 @@
  ACCEPTANCE_CHANCE_TOOLTIP_TITLE: "Probabilità di Accettazione"
  ACCEPTANCE_CHANCE_TOOLTIP_FOOTER: "Questa è una probabilità e non è mai garantita."
  AI_WILL_ATTACK_ENTRY_FORMAT: "$KEY$: $VALUE|-=2$"
- DP_MODIFIER_SCALE_FORMAT: "$KEY$: $VALUE+="$"
+ DP_MODIFIER_SCALE_FORMAT: "$KEY$: $VALUE|+=$"
  TWO_DP_NEG_ENTRY_FORMAT: "$KEY$: $VALUE|-=2$"
  TWO_DP_ENTRY_FORMAT: "nostro $KEY$: $VALUE|+=2$"
  TWO_DP_ENTRY_FORMAT_PERCENT: "$KEY|Y$: $VALUE|+2%$"
@@ -1232,6 +1234,7 @@
  PEACEBETTER: "\n(Questo accordo è migliore di quanto possiamo aspettarci)"
  NO_SEPARATE_PEACE: "@trigger_no! Non possiamo negoziare una pace separata tra due partner minori in una [war|e]."
  NO_SEPARATE_PEACE_COALITION: "@trigger_no! Non possiamo negoziare una pace separata in una [war|e] con il [casus_belli|e] [CASUS_BELLI.GetName]."
+ NO_SEPARATE_PEACE_WARGOAL_PROVINCE_OWNER: "@trigger_no! Non possiamo negoziare una pace separata con il proprietario di [PROVINCE.GetName], il bersaglio dell'obiettivo di [war|e]."
  PEACE_TOO_BIG: "@trigger_no! Un'offerta di pace non può avere un valore combinato superiore a #Y 100#!."
  PEACE_TOO_SMALL_WARSCORE: "@trigger_no! Per poter domandare qualcosa in una pace, abbiamo bisogno di almeno $NEED|Y$ in [war_score|e]. Attualmente ne abbiamo solo $CURR|Y$ contro $NAME$."
  NO_SEPARATE_PEACE_EARLY: "@trigger_no! Non possiamo abbandonare i nostri alleati finché non saranno passati $NUM|Y$ mesi. In questa [war|e], ciò avverrà il $WHEN|Y$."
@@ -1594,7 +1597,7 @@
  SUBJECT_INSTITUTION_SPREAD: "$EFFECT_LIST_BULLET$$NAME$ diffonde $VAL|+=2$ [institutions|e] [Concept('embraced', 'Adottate')|e] verso $CAPITAL$."
 
  SUBJECT_TYPE_SHARES_EXPLORATION: "$EFFECT_LIST_BULLET$$SUBJECT$ condivide ogni scoperta cartografica con $OVERLORD$."
- SUBJECT_TYPE_GIVES_MERCHANT: "$EFFECT_LIST_BULLET$ dà il $VALUE|2%$ dei loro [merchants|e] al $OVERLORD$."
+ SUBJECT_TYPE_GIVES_MERCHANT: "$EFFECT_LIST_BULLET$$SUBJECT$ dà il $VALUE|2%$ dei propri [merchants|e] al $OVERLORD$."
  SUBJECT_TYPE_SUBJECT_PAYS: "$EFFECT_LIST_BULLET$$SUBJECT$ paga $CASH$ al $OVERLORD$ ogni mese."
  SUBJECT_TYPE_PROTECTED_WHEN_ATTACKED: "$EFFECT_LIST_BULLET$$OVERLORD$ protegge lo $SUBJECT$ se attaccato."
  SUBJECT_TYPE_JOINS_OVERLORD_IN_WAR: "$EFFECT_LIST_BULLET$$SUBJECT$ si unisce al $OVERLORD$ nelle [wars|e]."

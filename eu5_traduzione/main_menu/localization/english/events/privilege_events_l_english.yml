@@ -12,6 +12,7 @@
  privilege_events.101.title: "Migrazione Verso [target_province.GetNameWithNoTooltip]"
  privilege_events.101.desc: "Ispirati dai privilegi concessi [migration_destination_country.Custom('IT_DAL_RANGO')][migration_destination_country.GetLongName], molti coloni provenienti da [scope_german_location.GetProvinceDefinition.GetName] hanno abbandonato le loro famiglie nella speranza di costruirsi una vita migliore a [target_province.GetName]. Sebbene tali spostamenti di popolazione siano consentiti dalle nostre leggi, molte di queste migrazioni potrebbero portare all'esaurimento della nostra popolazione."
  privilege_events.101.a: "Non c'è niente che possiamo fare?"
+ privilege_events.101.migrants_tt: "Circa #Y [SCOPE.GetValue('german_migration_total_people')|V0]#! persone di cultura [german_migrating_culture.GetName] lasceranno [scope_german_location.GetName] per [target_province.GetName] nei prossimi #Y [SCOPE.GetValue('german_migration_years')|V0]#! anni."
  privilege_events.101.tt: "Questo [event|e] è stato attivato perché [german_province.GetName] ha soddisfatto:\n[ShowTriggerConditionsForScope('privilege_events_100_is_in_bad_shape', SCOPE.sProvince('german_province').GetProvince.MakeScope.Self)]"
 
  privilege_events.110.title: "Una Nuova Famiglia Emergente per il Libro"
